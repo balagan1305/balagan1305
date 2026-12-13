@@ -77,7 +77,8 @@ I enjoy working with Python, SQL, data analytics, machine learning and computer 
 - Implemented facial landmark detection and Eye Aspect Ratio (EAR) analysis.
 - Integrated blink and yawn detection, head-pose tracking and real-time monitoring.
 - Added browser-based audio alerts for drowsiness events.
-
+- Developed an automated audio alert system for real-time driver safety monitoring.
+  
 🔗 [Live Demo](https://driveguard-ai-sri.streamlit.app/) | [GitHub Repository](https://github.com/balagan1305/Driveguard-AI)
 
 ### 4. Medi-Predict AI
