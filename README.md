@@ -47,6 +47,7 @@ I enjoy working with Python, SQL, data analytics, machine learning and computer 
 ## 🚀 Featured Projects
 
 ### 1. Customer Churn Analysis
+
 **Python | MySQL | XGBoost | Streamlit**
 
 - Analyzed customer churn patterns using the Telco Customer Churn dataset.
@@ -56,7 +57,31 @@ I enjoy working with Python, SQL, data analytics, machine learning and computer 
 
 🔗 [Live Demo](https://customer-churn-analysis-sri.streamlit.app/) | [GitHub Repository](https://github.com/balagan1305/Customer_Churn_Analysis)
 
-### 2. Medi-Predict AI
+### 2. E-Commerce Business Intelligence & Sales Analytics
+
+**MySQL | Advanced SQL | Streamlit | Business Intelligence**
+
+- Analyzed Brazilian Olist e-commerce data to uncover business insights.
+- Performed customer segmentation using RFM analysis.
+- Applied complex JOINs, CTEs, subqueries and window functions.
+- Explored revenue, product performance, seller performance and business trends.
+- Built an interactive Streamlit dashboard connected to a MySQL database to present key business metrics and analytical insights.
+
+🔗 [GitHub Repository](https://github.com/balagan1305/Ecommerce_SQL_Analytics)
+
+### 3. DRIVEGUARD AI
+
+**Python | OpenCV | MediaPipe | Streamlit | WebRTC**
+
+- Developed a real-time driver drowsiness monitoring application.
+- Implemented facial landmark detection and Eye Aspect Ratio (EAR) analysis.
+- Integrated blink and yawn detection, head-pose tracking and real-time monitoring.
+- Added browser-based audio alerts for drowsiness events.
+
+🔗 [Live Demo](https://driveguard-ai-sri.streamlit.app/) | [GitHub Repository](https://github.com/balagan1305/Driveguard-AI)
+
+### 4. Medi-Predict AI
+
 **Artificial Intelligence | Machine Learning | Streamlit**
 
 - Developed an AI-based healthcare prediction portfolio project.
@@ -64,27 +89,8 @@ I enjoy working with Python, SQL, data analytics, machine learning and computer 
 
 🔗 [Live Demo](https://medipredictaiportfolio-f3ktxgl6hswgkmh4kxv5x9.streamlit.app/) | [GitHub Repository](https://github.com/balagan1305/MediPredict_AI_Portfolio)
 
-### 3. DRIVEGUARD AI
-**Python | OpenCV | MediaPipe | Streamlit | WebRTC**
-
-- Developed a real-time driver drowsiness monitoring application.
-- Implemented facial landmark detection and eye aspect ratio (EAR) analysis.
-- Integrated blink and yawn detection, head-pose tracking and real-time monitoring.
-- Added browser-based audio alerts for drowsiness events.
-
-🔗 [Live Demo](https://driveguard-ai-sri.streamlit.app/) | [GitHub Repository](https://github.com/balagan1305/Driveguard-AI)
-
-### 4. E-Commerce Business Intelligence & Sales Analytics
-**MySQL | Advanced SQL | Business Intelligence**
-
-- Analyzed Brazilian Olist e-commerce data.
-- Performed customer segmentation using RFM analysis.
-- Used complex joins, CTEs, subqueries and window functions.
-- Explored revenue, product performance, seller performance and business trends.
-
-🔗 [GitHub Repository](https://github.com/balagan1305/Ecommerce_SQL_Analytics)
-
 ### 5. Face Detection
+
 **Python | OpenCV | Haar Cascade**
 
 - Developed a face detection application using OpenCV.
