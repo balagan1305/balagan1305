@@ -1,43 +1,47 @@
 # Hi, I'm Sri Devi Balagan 👋
 
-### Data Analytics | Artificial Intelligence | Machine Learning
+### Aspiring Data Analyst | Python | SQL | MySQL | Data Visualization
 
-B.Tech Artificial Intelligence and Data Science graduate passionate about transforming data into meaningful insights and building practical AI-powered applications.
-
-I enjoy working with Python, SQL, data analytics, machine learning and computer vision to solve real-world problems.
+B.Tech graduate in Artificial Intelligence and Data Science with hands-on experience in data analysis, SQL-based business intelligence, and machine learning projects.  
+Passionate about transforming raw data into actionable insights and developing practical, data-driven applications.
 
 ---
 
-## 👨‍💻 About Me
+## 👩‍💻 About Me
 
-- 🎓 B.Tech in Artificial Intelligence and Data Science (2022–2026)
-- 📊 Interested in Data Analytics, Business Intelligence and AI/ML.
-- 💻 Hands-on experience with Python, SQL, MySQL and data visualization.
-- 🚀 Built projects involving customer analytics, healthcare AI, computer vision and business intelligence.
-- 🌱 Continuously learning and developing practical technical skills.
+- 🎓 B.Tech in Artificial Intelligence and Data Science (2022–2026).
+- 📊 Interested in Data Analytics, Business Intelligence, and Machine Learning.
+- 💻 Hands-on experience with Python, SQL, MySQL, Pandas, and NumPy.
+- 📈 Experienced in data cleaning, exploratory data analysis, data visualization, and predictive modeling.
+- 🚀 Built projects involving customer churn analysis, e-commerce business intelligence, healthcare prediction, and computer vision.
+- 🌱 Continuously improving my analytical, technical, and problem-solving skills.
 
 ---
 
 ## 🛠️ Technical Skills
 
-**Programming & Database**
+**Programming & Databases**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 
-**Data Analytics & Visualization**
+**Data Analysis & Visualization**
 
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
 
-**AI, Machine Learning & Tools**
+**Machine Learning & Computer Vision**
 
 ![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-EC6B23?style=flat)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat)
+
+**Tools & Platforms**
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
@@ -48,54 +52,68 @@ I enjoy working with Python, SQL, data analytics, machine learning and computer 
 
 ### 1. Customer Churn Analysis
 
-**Python | MySQL | XGBoost | Streamlit**
+**Python | MySQL | Pandas | XGBoost | Streamlit**
 
-- Analyzed customer churn patterns using the Telco Customer Churn dataset.
-- Developed a machine learning model to identify customers at risk of leaving.
-- Created an interactive Streamlit dashboard for exploring churn insights.
-- Achieved an ROC-AUC score of 0.845 in model evaluation.
+- Analyzed the Telco Customer Churn dataset containing 7,043 customer records.
+- Performed data cleaning, exploratory data analysis, and customer behavior analysis.
+- Developed an XGBoost classification model to identify customers at risk of churn.
+- Evaluated model performance using accuracy, precision, recall, F1-score, and ROC-AUC.
+- Achieved a ROC-AUC score of **0.845**.
+- Built an interactive Streamlit dashboard with churn insights and customer-level predictions.
 
 🔗 [Live Demo](https://customer-churn-analysis-sri.streamlit.app/) | [GitHub Repository](https://github.com/balagan1305/Customer_Churn_Analysis)
+
+---
 
 ### 2. E-Commerce Business Intelligence & Sales Analytics
 
 **MySQL | Advanced SQL | Streamlit | Business Intelligence**
 
-- Analyzed Brazilian Olist e-commerce data to uncover business insights.
+- Analyzed Brazilian Olist e-commerce data to identify business trends and performance insights.
+- Designed a relational database schema containing 12 tables and developed 7 analytical views.
 - Performed customer segmentation using RFM analysis.
-- Applied complex JOINs, CTEs, subqueries and window functions.
-- Explored revenue, product performance, seller performance and business trends.
-- Built an interactive Streamlit dashboard connected to a MySQL database to present key business metrics and analytical insights.
+- Applied SQL JOINs, CTEs, subqueries, aggregations, and window functions.
+- Analyzed revenue, product categories, seller performance, payment methods, delivery trends, and customer reviews.
+- Developed a local interactive Streamlit dashboard to present business metrics and analytical findings.
 
 🔗 [GitHub Repository](https://github.com/balagan1305/Ecommerce_SQL_Analytics)
 
-### 3. DRIVEGUARD AI
+---
+
+### 3. DRIVEGUARD AI – Driver Drowsiness Detection
 
 **Python | OpenCV | MediaPipe | Streamlit | WebRTC**
 
-- Developed a real-time driver drowsiness monitoring application.
+- Developed a real-time driver drowsiness monitoring application using webcam input.
 - Implemented facial landmark detection and Eye Aspect Ratio (EAR) analysis.
-- Integrated blink and yawn detection, head-pose tracking and real-time monitoring.
-- Added browser-based audio alerts for drowsiness events.
-- Developed an automated audio alert system for real-time driver safety monitoring.
-  
+- Integrated blink detection, yawn detection, and head-pose monitoring.
+- Built a real-time monitoring dashboard using Streamlit and WebRTC.
+- Implemented browser-based audio alerts to notify users of drowsiness events.
+
 🔗 [Live Demo](https://driveguard-ai-sri.streamlit.app/) | [GitHub Repository](https://github.com/balagan1305/Driveguard-AI)
 
-### 4. Medi-Predict AI
+---
 
-**Artificial Intelligence | Machine Learning | Streamlit**
+### 4. Medi-Predict AI – Healthcare Prediction
 
-- Developed an AI-based healthcare prediction portfolio project.
-- Explored machine learning applications in healthcare prediction.
+**Python | Machine Learning | Scikit-learn | Streamlit**
+
+- Developed a machine learning-based healthcare prediction application.
+- Implemented prediction pipelines for diabetes, heart disease, and kidney disease.
+- Used trained machine learning models to generate predictions from user-provided inputs.
+- Built an interactive Streamlit interface for accessing the prediction functionality.
+- Organized model prediction logic into reusable Python modules and validated it with automated tests.
 
 🔗 [Live Demo](https://medipredictaiportfolio-f3ktxgl6hswgkmh4kxv5x9.streamlit.app/) | [GitHub Repository](https://github.com/balagan1305/MediPredict_AI_Portfolio)
+
+---
 
 ### 5. Face Detection
 
 **Python | OpenCV | Haar Cascade**
 
-- Developed a face detection application using OpenCV.
-- Implemented Haar Cascade-based face detection.
+- Developed a real-time face detection application using OpenCV.
+- Implemented Haar Cascade-based facial detection through webcam input.
 
 🔗 [GitHub Repository](https://github.com/balagan1305/Face-Detection)
 
@@ -103,9 +121,17 @@ I enjoy working with Python, SQL, data analytics, machine learning and computer 
 
 ## 🎓 Education
 
-**Bachelor of Technology – Artificial Intelligence and Data Science**
+**Bachelor of Technology – Artificial Intelligence and Data Science**  
+Grace College of Engineering, Tuticorin  
+CGPA: 7.16 | 2022–2026
 
-2022–2026
+**Higher Secondary Certificate (HSC) – Class XII**  
+Alagar Public School | CBSE  
+Percentage: 63% | 2022
+
+**Secondary School Leaving Certificate (SSLC) – Class X**  
+Alagar Public School | CBSE  
+Percentage: 68% | 2020
 
 ---
 
@@ -114,11 +140,12 @@ I enjoy working with Python, SQL, data analytics, machine learning and computer 
 **Python & Data Analytics Trainee — PYSpiders, Chennai**
 
 Training areas:
+
 - Python Programming
-- SQL
-- Python Libraries
-- Power BI
+- SQL and Database Fundamentals
+- Python Libraries for Data Analysis
 - Data Analysis and Visualization
+- Power BI Fundamentals
 
 ---
 
@@ -130,4 +157,4 @@ Training areas:
 
 ---
 
-*Always learning. Always building. Turning ideas into practical solutions.*
+*Always learning, continuously building, and turning data into meaningful insights.*
